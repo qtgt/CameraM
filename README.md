@@ -96,14 +96,6 @@ app/src/main/kotlin/com/cameramapp/cameram/
 - Location names come from the system `Geocoder`; offline or without a geocoder the watermark shows coordinates.
 - The project builds and its unit tests pass in this environment; camera behaviour still needs a check on a physical device.
 
-## Push to GitHub
-
-```bash
-cd GitHub/CameraM
-git remote add origin https://github.com/<your-account>/CameraM.git
-git branch -M main
-git push -u origin main
-```
 
 ---
 
@@ -180,11 +172,3 @@ Gradle Wrapper 默认使用腾讯云镜像下载 Gradle，如需官方源请修�
 - 地点名称依赖系统 `Geocoder`，离线或没有地理编码服务时显示经纬度。
 - 当前环境已完成编译与单元测试，相机相关行为仍需在真机上验证。
 
-### 推送到 GitHub
-
-```bash
-cd GitHub/CameraM
-git remote add origin https://github.com/<你的账号>/CameraM.git
-git branch -M main
-git push -u origin main
-```
