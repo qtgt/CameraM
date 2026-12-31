@@ -145,7 +145,7 @@ app/src/main/kotlin/com/cameramapp/cameram/
 | 水印 | 时间、地点、自定义文字、自定义 Logo、位置、颜色 |
 | 硬件检测 | Camera2 级别、RAW、手动传感器、人脸检测、ISO / 快门范围 |
 
-### 构建
+### 自行构建
 
 环境要求：JDK 17、Android SDK Platform 36、Build-Tools 36.0.0。
 
